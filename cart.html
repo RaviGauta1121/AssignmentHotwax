@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart - ShopHub</title>
+
+    <!-- Fonts and icons (same as landing/auth) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-left">
+          <a href="home.html" class="logo">ShopHub</a>
+          <span class="nav-tagline">Your cart</span>
+        </div>
+        <div class="nav-menu">
+          <a href="home.html" class="btn btn-secondary">
+            <i class="fa-solid fa-arrow-left"></i>
+            Continue Shopping
+          </a>
+          <button class="btn btn-logout" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container">
+      <div class="page-header">
+        <h1 class="page-title">
+          <i class="fa-solid fa-cart-shopping"></i>
+          Shopping Cart
+        </h1>
+        <div class="cart-status" id="cartCount">0 items</div>
+      </div>
+
+      <div class="cart-container">
+        <div class="cart-items" id="cartItems">
+          <!-- Dynamic cart items will be inserted here -->
+        </div>
+
+        <div class="cart-summary">
+          <h2>
+            <i class="fa-solid fa-receipt"></i>
+            Order Summary
+          </h2>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span class="amount" id="subtotal">$0.00</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Tax (10%)</span>
+            <span class="amount" id="tax">$0.00</span>
+          </div>
+
+          <div class="summary-row total-row">
+            <span>Total</span>
+            <span class="amount total" id="total">$0.00</span>
+          </div>
+
+          <button class="btn btn-primary btn-checkout" id="checkoutBtn">
+            <i class="fa-solid fa-credit-card"></i>
+            <span>Proceed to Checkout</span>
+          </button>
+
+          <div class="summary-footer">
+            <div class="promo-section">
+              <div class="input-wrapper">
+                <i class="fa-solid fa-tag"></i>
+                <input type="text" placeholder="Promo code" id="promoCode" />
+              </div>
+              <button class="btn btn-secondary btn-promo">Apply</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="js/cart/cart.js"></script>
+  </body>
+</html>
